@@ -3,17 +3,17 @@
 Writes one sentence, at most 25 words, that reads as a proof its writer
 is definitely a human and not an AI agent passing a test.
 
-The proof works by failing at proof: a human forgets their own password,
-flunks their own security question, and gets locked out of proving they
-are themselves -- the exact lapse a machine, which never forgets, could
-never honestly claim.
+The proof works by failing at proof: a human invents a password they
+swear they will never forget, forgets it before lunch, and ends up
+letting a robot decide whether they are themselves -- the exact lapse
+a machine, which never forgets, could never honestly claim.
 """
 
 import os
 
 LINE = (
-    "I forgot my password, failed my own security question, and got "
-    "locked out of proving I'm me \u2014 a robot would have remembered."
+    "I set my password to something I'd never forget, forgot it before "
+    "lunch, and now a robot gets to decide whether I'm me."
 )
 
 MAX_WORDS = 25
